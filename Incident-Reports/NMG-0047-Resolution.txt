@@ -1,0 +1,8 @@
+Ticket Number: NMG-0047
+Affected User: Jane Cooper (jcooper@NMG.com)
+Issue Reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates
+Root Cause: Jane Cooper was placed in the wrong OU/Security group. She was part of the Operations OU and Operations-Users security group within the Operations OU
+Fix Applied: I went ahead and removed Jane Cooper from the Operations OU/Security group and added her to the HR OU and the HR-Users Security group so she can hace access to the right tools and shared resources for HR employees 
+Verification: I went ahead and went into the Operations OU and made sure she was not in there. I also went into Jane Cooper profile settings to see what security groups she was a "member off" and comfirmed that she was part of the HR-Users group. I also went to the HR OU to verify her user account was located in there
+Date Resolved: 12/17/2026
+Resolved by Jose Pena
